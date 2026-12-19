@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+jupyter
+vaderSentiment
+# Optional, used automatically when installed:
+# xgboost
